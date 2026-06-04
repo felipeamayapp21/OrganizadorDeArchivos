@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+venv/
+.venv/
+.vscode/
+.idea/
+*.undo.json
+_config.yml
+
+# Config personal de opencode — no pertenece al repo
+.opencode/
